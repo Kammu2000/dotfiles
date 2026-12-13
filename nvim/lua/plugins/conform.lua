@@ -50,6 +50,7 @@ return {
 			typescript = js_formatter,
 			javascriptreact = js_formatter,
 			typescriptreact = js_formatter,
+			markdown = { "prettier" },
 			-- No entry for c/cpp: format_on_save below falls back to
 			-- clangd's built-in formatter instead (I prefer keeping .clang-format in a c++ repo)
 		},
